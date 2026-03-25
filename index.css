@@ -1,0 +1,146 @@
+:root {
+    --bg-dark: #000000;
+    --bg-card: #0a0a0a;
+    --border-color: #1a1a1a;
+    --text-main: #ffffff;
+    --text-muted: #888888;
+    --accent: #ffffff;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    overflow-x: hidden;
+}
+
+.navbar {
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 20px 0;
+}
+
+.hero-section {
+    padding: 160px 0;
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.display-1 {
+    letter-spacing: -4px;
+    font-weight: 800;
+}
+
+.section-title {
+    font-size: 0.8rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 40px;
+    display: block;
+}
+
+.experience-card {
+    background: linear-gradient(145deg, #0a0a0a, #050505);
+    border: 1px solid var(--border-color);
+    border-radius: 0;
+    padding: 40px;
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    height: 100%;
+}
+
+.experience-card:hover {
+    border-color: #444;
+    background: linear-gradient(145deg, #0f0f0f, #0a0a0a);
+    transform: translateY(-5px);
+}
+
+.experience-card .icon-box {
+    width: 50px;
+    height: 50px;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    border: 1px solid var(--border-color);
+}
+
+.badge-custom {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    font-size: 0.7rem;
+    padding: 5px 12px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    display: inline-block;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-lang {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    font-size: 0.8rem;
+    padding: 8px 20px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.btn-lang:hover {
+    background: #fff;
+    color: #000;
+}
+
+.education-item {
+    border-left: 1px solid var(--border-color);
+    padding-left: 30px;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.education-item::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 0;
+    width: 9px;
+    height: 9px;
+    background: #fff;
+}
+
+.footer {
+    padding: 80px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+.text-gradient {
+    background: linear-gradient(to right, #fff, #444);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #000;
+}
+::-webkit-scrollbar-thumb {
+    background: #222;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #333;
+}
+
+a {
+    text-decoration: none;
+    transition: opacity 0.3s;
+}
+a:hover {
+    opacity: 0.7;
+}

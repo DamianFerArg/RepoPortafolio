@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Damian Fernandez - Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#" id="nav-title">DAMIAN FERNANDEZ</a>
+            <div class="d-flex align-items-center gap-3">
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#experience" id="nav-exp">Experiencia</a></li>
+                        <li class="nav-item"><a className="nav-link" href="#education" id="nav-edu">Formación</a></li>
+                    </ul>
+                </div>
+                <button id="lang-toggle" class="btn-lang rounded-pill d-flex align-items-center gap-2">
+                    <i data-lucide="languages" style="width: 14px;"></i> <span id="lang-text">EN</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-1 text-gradient mb-4" id="hero-title">DAMIAN FERNANDEZ</h1>
+            <h2 class="h4 text-white mb-5 tracking-widest" id="hero-subtitle">Desarrollador Fullstack</h2>
+            <p class="lead text-white mx-auto mb-5" style="max-width: 700px;" id="hero-desc">
+                Especializado en crear soluciones digitales escalables y eficientes. Experiencia en sector público y privado, desde e-commerce hasta sistemas de gestión municipal.
+            </p>
+            <div class="d-flex justify-content-center gap-4">
+                <a href="https://github.com/DamianFerArg" target="_blank" class="text-white"><i data-lucide="github"></i></a>
+                <a href="https://linkedin.com/in/fullstack-fernandez" target="_blank" class="text-white"><i data-lucide="linkedin"></i></a>
+                <a href="mailto:damianfer1304@gmail.com" class="text-white"><i data-lucide="mail"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <section id="experience" class="container py-5">
+        <span class="section-title" id="sec-exp-title">Experiencia</span>
+        <div class="row g-5" id="experience-list">
+            <!-- Experience items will be injected here -->
+        </div>
+    </section>
+
+    <section id="education" class="container py-5">
+        <span class="section-title" id="sec-edu-title">Formación</span>
+        <div class="row">
+            <div class="col-lg-8" id="education-list">
+                <!-- Education items will be injected here -->
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer mt-5">
+        <div class="container text-center">
+            <p class="mb-4 text-white small tracking-widest" id="footer-copy">© 2026 — DAMIAN FERNANDEZ</p>
+            <div class="d-flex justify-content-center gap-4">
+                <a href="https://github.com/DamianFerArg" class="text-white"><i data-lucide="github" style="width: 20px;"></i></a>
+                <a href="https://linkedin.com/in/fullstack-fernandez" class="text-white"><i data-lucide="linkedin" style="width: 20px;"></i></a>
+                <a href="mailto:damianfer1304@gmail.com" class="text-white"><i data-lucide="mail" style="width: 20px;"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const CONTENT = {
+            es: {
+                title: "DAMIAN FERNANDEZ",
+                subtitle: "Desarrollador Fullstack",
+                heroDesc: "Especializado en crear soluciones digitales escalables y eficientes. Experiencia en sector público y privado, desde e-commerce hasta sistemas de gestión municipal.",
+                nav: {
+                    exp: "Experiencia",
+                    edu: "Formación"
+                },
+                experience: [
+                    {
+                        title: "Desarrollador FullStack",
+                        company: "Municipalidad de San Martín",
+                        period: "2023 - Actualidad",
+                        description: "Desarrollo y mantenimiento de aplicaciones municipales para agilizar trámites. Liderazgo en proyectos como Tránsito Municipal (+300 contribuyentes diarios) y PortalCiudadano (+30,000 usuarios).",
+                        icon: "globe",
+                        tags: ["C# .NET 4.0", "SQL", "Python", "WebServices", "SSRS"]
+                    },
+                    {
+                        title: "Desarrollador Fullstack",
+                        company: "Club Las Heras",
+                        period: "2025 - 2026",
+                        description: "Desarrollo de aplicación interna para gestión de socios con RFID y archivos DBF. Implementación de credenciales virtuales con escaneo de DNI e impresión de tickets.",
+                        icon: "cpu",
+                        tags: ["Python", "Flask", "JavaScript", "Clipper"]
+                    },
+                    {
+                        title: "Desarrollador de Software",
+                        company: "Sociedad Argentina De Locutores",
+                        period: "2025 - 2026",
+                        description: "Reversionado de aplicación para diseño responsive. Creación de módulos ABM para usuarios y sistema de calendario para eventos y recordatorios de pagos.",
+                        icon: "layers",
+                        tags: ["HTML", "CSS", "Bootstrap", "C# .NET"]
+                    },
+                    {
+                        title: "Desarrollador Web FullStack",
+                        company: "Celeste Cielo Indumentaria",
+                        period: "2024 - 2025",
+                        description: "E-Commerce de indumentaria con sistema de login, filtros avanzados, reportes diarios y actualización instantánea de stock. Integración con WhatsappApi.",
+                        icon: "rocket",
+                        tags: ["JS", "Firestore", "Firebase Storage", "HTML/CSS"]
+                    },
+                    {
+                        title: "Desarrollador Web FrontEnd",
+                        company: "Gerenciamientos G.B",
+                        period: "2023",
+                        description: "Reversionado de aplicación para dispositivos móviles y optimización de página responsive para PC, mejorando la versatilidad y apariencia visual.",
+                        icon: "code-2",
+                        tags: ["HTML", "CSS", "Bootstrap"]
+                    }
+                ],
+                education: [
+                    {
+                        school: "CoderHouse",
+                        degree: "Desarrollador Full-Stack",
+                        period: "2022 - 2024",
+                        details: "JavaScript, React JS, Programación Backend"
+                    },
+                    {
+                        school: "Alumni",
+                        degree: "Curso en SQL",
+                        period: "2023",
+                        details: "Manejo avanzado de bases de datos relacionales"
+                    },
+                    {
+                        school: "CENTRO DE LENGUAS VB",
+                        degree: "FCE y Advanced",
+                        period: "2014 - 2017",
+                        details: "Certificado EF SET: C2 PROFICIENT"
+                    }
+                ]
+            },
+                // <!--INGLES ACA -->
+            en: {
+                title: "DAMIAN FERNANDEZ",
+                subtitle: "Full-Stack Developer",
+                heroDesc: "Specialized in creating scalable and efficient digital solutions. Experience in public and private sectors, from e-commerce to municipal management systems.",
+                nav: {
+                    exp: "Experience",
+                    edu: "Education"
+                },
+                experience: [
+                    {
+                        title: "Full-Stack Developer",
+                        company: "Municipality of San Martín",
+                        period: "2023 - Now",
+                        description: "Development and maintenance of municipal applications to streamline procedures. Leadership in projects like Municipal Traffic (+300 daily taxpayers) and PortalCiudadano (+30,000 users).",
+                        icon: "globe",
+                        tags: ["C# .NET 4.0", "SQL", "Python", "WebServices", "SSRS"]
+                    },
+                    {
+                        title: "Full-Stack Developer",
+                        company: "Las Heras Club",
+                        period: "2025 - 2026",
+                        description: "Internal application development for member management using RFID and DBF files. Implementation of virtual credentials with ID scanning and ticket printing.",
+                        icon: "cpu",
+                        tags: ["Python", "Flask", "JavaScript", "Clipper"]
+                    },
+                    {
+                        title: "Software Developer",
+                        company: "Argentine Society of Broadcasters",
+                        period: "2025 - 2026",
+                        description: "Application redesign for responsive layout. Creation of CRUD modules for users and calendar system for events and payment reminders.",
+                        icon: "layers",
+                        tags: ["HTML", "CSS", "Bootstrap", "C# .NET"]
+                    },
+                    {
+                        title: "Full-Stack Developer",
+                        company: "Celeste Cielo Indumentaria",
+                        period: "2024 - 2025",
+                        description: "Clothing E-commerce platform with secure login, advanced filtering, daily reporting, and real-time stock updates. WhatsApp API integration.",
+                        icon: "rocket",
+                        tags: ["JS", "Firestore", "Firebase Storage", "HTML/CSS"]
+                    },
+                    {
+                        title: "FrontEnd Developer",
+                        company: "Gerenciamientos G.B",
+                        period: "2023",
+                        description: "Redesign of a mobile application and responsive webpage for PC, enhancing versatility and improving visual appearance.",
+                        icon: "code-2",
+                        tags: ["HTML", "CSS", "Bootstrap"]
+                    }
+                ],
+                education: [
+                    {
+                        school: "CoderHouse",
+                        degree: "Full-Stack Developer",
+                        period: "2022 - 2024",
+                        details: "JavaScript, React JS, Backend Programming"
+                    },
+                    {
+                        school: "Alumni",
+                        degree: "SQL Course",
+                        period: "2023",
+                        details: "Advanced management of relational databases"
+                    },
+                    {
+                        school: "CENTRO DE LENGUAS VB",
+                        degree: "FCE and Advanced Studies",
+                        period: "2014 - 2017",
+                        details: "Certificate EF SET: C2 PROFICIENT"
+                    }
+                ]
+            }
+        };
+
+        let currentLang = 'es';
+
+        function render() {
+            const t = CONTENT[currentLang];
+            
+            // Update static texts
+            document.getElementById('nav-title').innerText = t.title;
+            document.getElementById('nav-exp').innerText = t.nav.exp;
+            document.getElementById('nav-edu').innerText = t.nav.edu;
+            document.getElementById('lang-text').innerText = currentLang === 'es' ? 'EN' : 'ES';
+            
+            document.getElementById('hero-title').innerText = t.title;
+            document.getElementById('hero-subtitle').innerText = t.subtitle;
+            document.getElementById('hero-desc').innerText = t.heroDesc;
+            
+            document.getElementById('sec-exp-title').innerText = t.nav.exp;
+            document.getElementById('sec-edu-title').innerText = t.nav.edu;
+            document.getElementById('footer-copy').innerText = `© 2026 — ${t.title}`;
+
+            // Render Experience
+            const expList = document.getElementById('experience-list');
+            expList.innerHTML = t.experience.map(item => `
+                <div class="col-lg-6">
+                    <div class="experience-card">
+                        <div class="d-flex justify-content-between align-items-start mb-4">
+                            <div class="icon-box"><i data-lucide="${item.icon}"></i></div>
+                            <small class="text-white font-monospace">${item.period}</small>
+                        </div>
+                        <h3 class="h4 fw-bold mb-2">${item.title}</h3>
+                        <p class="text-white small mb-4">${item.company}</p>
+                        <p class="text-white mb-5 leading-relaxed">${item.description}</p>
+                        <div class="mt-auto">
+                            ${item.tags.map(tag => `<span class="badge-custom">${tag}</span>`).join('')}
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+
+            // Render Education
+            const eduList = document.getElementById('education-list');
+            eduList.innerHTML = t.education.map(edu => `
+                <div class="education-item">
+                    <small class="text-white font-monospace">${edu.period}</small>
+                    <h4 class="h5 fw-bold mt-2">${edu.school}</h4>
+                    <p class="mb-2">${edu.degree}</p>
+                    <p class="text-white small mb-0">${edu.details}</p>
+                </div>
+            `).join('');
+
+            // Re-create icons
+            lucide.createIcons();
+        }
+
+        document.getElementById('lang-toggle').addEventListener('click', () => {
+            currentLang = currentLang === 'es' ? 'en' : 'es';
+            render();
+        });
+
+        // Initial render
+        render();
+    </script>
+</body>
+</html>
